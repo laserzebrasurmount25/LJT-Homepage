@@ -4,12 +4,12 @@ title: "Junteng Liu"
 author_profile: true
 ---
 
-**First-year PhD candidate at the HKUST NLP Group**
+**First-year PhD candidate at HKUST NLP Group**
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Position:** First-year PhD candidate at the HKUST NLP Group
+- **Position:** First-year PhD candidate at HKUST NLP Group
 - **Ph.D. supervisor:** Professor Junxian He
 - **Undergraduate advising:** Professor Junxian He previously advised Junteng Liu during undergraduate studies at Shanghai Jiao Tong University
 
@@ -18,7 +18,7 @@ author_profile: true
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present)
 - **B.Eng.**, Shanghai Jiao Tong University (2020–2024)
 - Graduated from Shanghai Jiao Tong University in June 2024
-- **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University
+- Received Zhiyuan Honor Scholarship at Shanghai Jiao Tong University
 
 ## Research Experience
 
